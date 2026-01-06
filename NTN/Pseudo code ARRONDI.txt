@@ -1,0 +1,19 @@
+ARRONDI
+nombreEntrer = 3.14
+flottantNombreEntrer = nombreEntrer %f
+
+switch (ARRONDI)
+cas 1 SI flottantNombreEntrer >= 0.25 OU >= 0.75 ALORS
+FAIRE i + 0.01 TANT QUE flottantNombreEntrer < 0.5 OU 0
+
+cas 2 SI flottantNombreEntrer < 0.25 OU < 0.75 ALORS
+FAIRE i - 0.01 TANT QUE flottantNombreEntrer > 0 OU 0.5
+
+ARRONDI = i
+fin boucle
+
+nombreEntrer = nombreEntrer + ARRONDI
+
+afficher nombreEntrer
+
+fin

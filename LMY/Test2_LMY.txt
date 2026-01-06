@@ -1,0 +1,18 @@
+//-- Fonction ARRONDI --//
+// Paramètre d'entrée : ValeurEntree --> (variable réelle flottante)
+// Paramètre de sortie : -
+
+//-- Déclaration variables locales --//
+ValeurVirgule = 0 (variable réelle flottante)
+ValeurSortie = 0 (variable réelle flottante)
+
+
+Si (ValeurEntree % 1) > 0.25
+	ValeurVirgule = 0.5
+Autrement
+	ValeurVirgule = 0.0
+	
+ValeurSortie = (ValeurEntree / 1) + ValeurVirgule
+
+retourne ValeurSortie
+	

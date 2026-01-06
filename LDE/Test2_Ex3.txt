@@ -1,0 +1,24 @@
+Début de la fonction ARRONDI
+
+ Initialisation des variables
+ int entier;
+ float dec;
+
+ entier prend la valeur entier de la valeur d'entrée             
+ dec prend le résulat de l'opération valeur d'entrée moins entier;
+
+ Si entier > 0 et dec > 0 alors
+    Si dec < 0.25 alors
+        retourner la valeur entier
+    Sinon Si dec < 0.75 alors
+        retourner la valeur entier + 0.5
+    Sinon
+        retourner la valeur entier + 1
+ Sinon
+    Si dec > -0.25 alors
+        retourner la valeur entier
+    Sinon Si dec > -0.75 alors
+        retourner la valeur entier - 0.5
+    Sinon
+        retourner la valeur entier - 1
+FIN

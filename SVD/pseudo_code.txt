@@ -1,0 +1,21 @@
+ARRONDI reçois valeur_reelle
+nouvelle_valeur = valeur_reelle ET valeur avant virgule //récupère uniquement les valeurs avant la virgule 
+virgule  = valeur_reelle modulo 10 //récupère uniquement les valeurs après la virgule
+arrondi = 0
+
+Si virgule <= 50 Alors //Si plus petit ou églae à 0,5
+	Si virgule < 25 Alors //Si plus petit que 0,25
+		arrondi = 0
+	Fin_Si
+arrondi = 5
+Autrement
+	Si virgule >= 75 Alors //Si plus grand ou églae à 0,75
+		arrondi = 0
+		nouvelle_valeur + 1 
+	Autrement //Le cas restant avec si la valeur est plus petite que 0,75 mais plus grande que 0,5
+		arrondi = 5
+	Fin_Si
+Fin_Si
+
+nouvelle_valeur = nouvelle_valeur + (arrondi >> 2) //Assemble le résultat final de l'arrondi 
+Retourne nouvelle_valeur

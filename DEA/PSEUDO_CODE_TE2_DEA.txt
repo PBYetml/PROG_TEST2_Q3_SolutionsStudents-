@@ -1,0 +1,15 @@
+Sortie virgule flottante ARRONDI (Entrée varible Virgule flottante ) 
+
+ SI (Entrée / 0.5) > 1 Alors 
+	SI (Entrée / 0.75) > 1 Alors 
+		Entrée - (Entrée MODULO 0.1) 
+		Entrée + 1
+	Autrement SI (Entrée / 0.75) < 1 Alors 
+	Entrée - (Entrée MODULO 0.1) 
+	Entrée + 0.5
+ Autrement SI (Entrée / 0.5) < 1 Alors 
+	SI (Entrée / 0.25) > 1 Alors 
+		Entrée - (Entrée MODULO 0.1) 
+		Entrée + 0.5
+	Autrement SI (Entrée / 0.25) < 1 Alors 
+		Entrée - (Entrée MODULO 0.1)

@@ -1,0 +1,23 @@
+déclaration de la fonction ARRONDI avec comme variable d'entrée flottante intitulée valIn et variable de sortie flottante
+
+déclaration de la variable valOut comme entier signé 32 bits
+
+la valeur de la variable entrée dans la fonction est mémorisée dans valIn
+la variable valOut prends la valeur de valIn afin de garder que les chiffres avant la virgule.
+
+test si les deux chiffres après la virgule de la valeur valIn moudulo 1 sont plus grands que 0.25
+	{		
+ 	oui alors un nouveau test si les deux chiffres après la virgule de la valeur valIn sont plus petit que 0.75
+		{
+		oui alors la variable valIn est égale à 0.5
+		}
+		{
+		non alors la variable valIn est égale à 1 afin d'arrondire au dessus
+		}	
+	}
+	{
+	non alors la valeur de la variable valIn est égale à 0 afin d'arrondir au dessous
+	}
+ajouter à valIn la valeur de la variable valOut. 
+
+renvoyer comme résultat de la fonction valIn

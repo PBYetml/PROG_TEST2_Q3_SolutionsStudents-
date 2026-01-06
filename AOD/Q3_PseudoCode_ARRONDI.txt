@@ -1,0 +1,8 @@
+Fontion ARRONDI(ValeurNonArrondi : Réel) : Réel
+	Si ValeurNonArrondi >= 0
+		ValeurArrondi = (Entier(ValeurNonArrondi * 2 + 0.5))/2
+	Autrement si ValeurNonArrondi < 0
+		ValeurArrondi = (Entier(ValeurNonArrondi * 2 - 0.5))/2
+	Fin_Si	
+
+	Retourner ValeurArrondi

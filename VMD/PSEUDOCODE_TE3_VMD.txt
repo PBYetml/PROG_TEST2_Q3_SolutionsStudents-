@@ -1,0 +1,11 @@
+Fonction ARRONDI type Flotant, parametre entree: ValEntre type flotant:
+ValSortie = 0
+SI ValEntre a un chiffre qui est après la virgule est qui est plus grand ou egal à 5
+ALORS Chiffre precedent le chiffre plus grand que 5 augmente de 1 et est mis dans ValSortie 
+AUTREMENT le premier chiffre significatif après la virgule devient 0 est mis dans ValSortie
+
+Retour de la Variable ValSortie
+
+dans MAIN:
+
+printf de la valeur de la variable ValSortie

@@ -1,0 +1,20 @@
+Auteur : Timéo Doleyres
+
+Nom de la fonction :  ARRONDI
+Paramêtre d'entrée : ValRec  (Entier Réel de type float)
+Paramêtre de sortie : -
+
+ValUnit = 0 (Entier Réel de type float)
+ValCalc = 0 (Entier signer de type int)
+ValPrint = 0 (Entier Réel de type float)
+
+ValCalc = ValRec
+ValUnit = ValRec % ValCalc
+
+Si ValUnit < 0 Alors ValUnit = ValUnit * (-1)
+
+Si ValUnit < 0.25 Alors ValPrint = ValCalc + ValUnit
+Si ValUnit > 0.25 Alors ValPrint = ValCalc + 0.5
+Si ValUnit > 0.5 Alors ValPrint = ValCalc + 1
+
+Afficher la valeur de ValPrint sur la console

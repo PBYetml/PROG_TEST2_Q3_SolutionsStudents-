@@ -1,0 +1,15 @@
+// Allenbach Christophe
+
+
+float ARRONDI(ValEn)
+{
+scanf("%f &ValEn")
+
+ValEn = ValEn << 2
+Si ((ValEn & bit1) < 5) Alors
+
+ ValEn = ValEn -1
+ Autremtent 
+ ValEn = ValEn + 1
+
+}
